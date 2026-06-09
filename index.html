@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AceAI — AI Interview Coach</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<canvas id="cvs"></canvas>
+<div class="scan-line"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <span class="logo">AceAI</span>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="ham" id="ham" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob-menu" id="mobmenu">
+  <a href="#home" onclick="closeMob()">Home</a>
+  <a href="#features" onclick="closeMob()">Features</a>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="mesh"></div>
+  <div class="hero-inner">
+
+    <div class="hero-text">
+      <div class="badge"><span class="badge-dot"></span>AI Interview Coach</div>
+      <h1>Crack Your Dream Job Interviews with <em>AI</em></h1>
+      <p class="hero-sub">Practice real interview questions, get instant feedback, and improve your communication skills with AI-powered coaching.</p>
+      <div class="btn-row">
+        <a href="#features" class="btn-solid">Start Practice <span>→</span></a>
+        <a href="#features" class="btn-ghost">Explore Features</a>
+      </div>
+    </div>
+
+    <div class="hero-scene" id="scene">
+      <div class="rings">
+        <div class="rng"></div>
+        <div class="rng"></div>
+        <div class="rng"></div>
+        <div class="rng"></div>
+      </div>
+      <div class="orbit">
+        <div class="cap cap1"></div>
+        <div class="cap cap2"></div>
+        <div class="cap cap3"></div>
+        <div class="cap cap4"></div>
+      </div>
+      <div class="ai-core">
+        <div class="ai-ball">
+          <div class="ai-face">
+            <div class="ai-eyes">
+              <span class="ai-eye"></span>
+              <span class="ai-eye"></span>
+            </div>
+            <div class="ai-mouth"></div>
+          </div>
+        </div>
+        <div class="node"></div><div class="node"></div>
+        <div class="node"></div><div class="node"></div>
+        <div class="node"></div>
+      </div>
+
+      <!-- Floating mic -->
+      <div class="float-obj mic">🎙️<br><span style="font-size:.65rem;color:var(--primary);font-weight:600">LIVE</span></div>
+
+      <!-- Resume card -->
+      <div class="float-obj resume-card">
+        <div class="scan-anim"></div>
+        <div class="resume-label">📄 Resume</div>
+        <div class="resume-lines">
+          <div class="rl"></div><div class="rl"></div>
+          <div class="rl"></div><div class="rl"></div>
+        </div>
+      </div>
+
+      <!-- Speech bubble -->
+      <div class="float-obj speech">💬<br>Q&A Ready</div>
+
+      <!-- Score cards -->
+      <div class="float-obj scard sc1">
+        <div class="scard-label">Confidence Score</div>
+        <div class="scard-val">87%</div>
+        <div class="scard-sub">↑ Strong delivery</div>
+      </div>
+      <div class="float-obj scard sc2">
+        <div class="scard-label">Answer Quality</div>
+        <div class="scard-val">High ✓</div>
+        <div class="scard-sub">Well structured</div>
+      </div>
+      <div class="float-obj scard sc3">
+        <div class="scard-label">Communication</div>
+        <div class="scard-val">82%</div>
+        <div class="scard-sub">Clear & concise</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat reveal"><div class="stat-n">200K+</div><div class="stat-l">Interviews Practiced</div></div>
+  <div class="stat reveal"><div class="stat-n">94%</div><div class="stat-l">Job Success Rate</div></div>
+  <div class="stat reveal"><div class="stat-n">50K+</div><div class="stat-l">Careers Boosted</div></div>
+  <div class="stat reveal"><div class="stat-n">4.9★</div><div class="stat-l">User Rating</div></div>
+</div>
+
+<!-- FEATURES -->
+<section id="features" style="padding:120px 6%">
+  <div class="container">
+    <div class="sec-hdr reveal">
+      <div class="stag">Features</div>
+      <h2 class="stitle">Everything You Need to <span>Ace Any Interview</span></h2>
+      <p class="ssub">Three powerful AI tools to take you from nervous to confident, fast.</p>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+
+    <!-- Card 1 -->
+    <div class="flip-wrap reveal" onclick="this.classList.toggle('flipped')" title="Click to flip">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <span class="fi-icon">🎙️</span>
+          <div class="fi-title-front">Mock Interview Simulation</div>
+          <div class="fi-hint">Hover or tap to explore →</div>
+        </div>
+        <div class="flip-back">
+          <div class="fb-title">Mock Interview AI</div>
+          <div class="fb-desc">Real-time interview simulation with AI feedback. Practice like it's the real thing.</div>
+          <ul class="fb-list">
+            <li>Real company questions</li>
+            <li>Voice-based interaction</li>
+            <li>Instant scoring</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="flip-wrap reveal" onclick="this.classList.toggle('flipped')" title="Click to flip">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <span class="fi-icon" style="position:relative">📄<div class="scan-anim" style="border-radius:4px"></div></span>
+          <div class="fi-title-front">Resume Analyzer</div>
+          <div class="fi-hint">Hover or tap to explore →</div>
+        </div>
+        <div class="flip-back">
+          <div class="fb-title">AI Resume Analyzer</div>
+          <div class="fb-desc">Get instant feedback on your CV and make it recruiter-ready in minutes.</div>
+          <ul class="fb-list">
+            <li>ATS optimization score</li>
+            <li>Keyword suggestions</li>
+            <li>Professional improvements</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="flip-wrap reveal" onclick="this.classList.toggle('flipped')" title="Click to flip">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <span class="fi-icon">🧠💬</span>
+          <div class="fi-title-front">AI Feedback Coach</div>
+          <div class="fi-hint">Hover or tap to explore →</div>
+        </div>
+        <div class="flip-back">
+          <div class="fb-title">Real-Time Feedback Coach</div>
+          <div class="fb-desc">Improve answers instantly with AI guidance tailored to each question type.</div>
+          <ul class="fb-list">
+            <li>Speech clarity scoring</li>
+            <li>Confidence tracking</li>
+            <li>Answer rewriting suggestions</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-inner container">
+    <div class="about-text reveal">
+      <div class="stag">About</div>
+      <h2>About <span>AceAI Interview Coach</span></h2>
+      <p>AceAI is a next-generation AI-powered interview preparation platform designed to help students and professionals practice real interview scenarios, improve communication skills, and boost confidence.</p>
+      <div class="about-list">
+        <div class="alist-item">
+          <span class="alist-icon">🎯</span>
+          <div class="alist-txt">
+            <strong>AI-Powered Mock Interviews</strong>
+            <span>Simulate real company interviews with adaptive AI questions</span>
+          </div>
+        </div>
+        <div class="alist-item">
+          <span class="alist-icon">⚡</span>
+          <div class="alist-txt">
+            <strong>Real-Time Feedback System</strong>
+            <span>Instant scoring on communication, clarity, and confidence</span>
+          </div>
+        </div>
+        <div class="alist-item">
+          <span class="alist-icon">📄</span>
+          <div class="alist-txt">
+            <strong>Resume Improvement Tools</strong>
+            <span>ATS-optimized CV feedback with keyword analysis</span>
+          </div>
+        </div>
+        <div class="alist-item">
+          <span class="alist-icon">🏆</span>
+          <div class="alist-txt">
+            <strong>Career Readiness Scoring</strong>
+            <span>Track your progress and measure interview readiness over time</span>
+          </div>
+        </div>
+      </div>
+      <a href="#features" class="btn-solid" style="align-self:flex-start">Start Your Journey →</a>
+    </div>
+
+    <div class="about-scene reveal">
+      <div class="interview-room">
+        <div class="room-screen">
+          <div class="room-screen-scan"></div>
+          <span class="ai-label">🤖 AceAI is listening...</span>
+        </div>
+        <div class="room-candidate">👤</div>
+        <div class="room-desk">
+          <div class="desk-btn">🎙️ Mic</div>
+          <div class="desk-btn active">⏺ Recording</div>
+          <div class="desk-btn">📊 Score</div>
+        </div>
+      </div>
+      <div class="atag atag-1">✓ Question Analyzed</div>
+      <div class="atag atag-2">⚡ AI Scoring...</div>
+      <div class="atag atag-3">🎯 Confidence: 87%</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="ft-inner">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <span class="logo" style="font-size:1.35rem">AceAI</span>
+        <p>The smartest way to prepare for interviews — powered by artificial intelligence.</p>
+        <div class="socials">
+          <a href="#" class="soc">𝕏</a>
+          <a href="#" class="soc">in</a>
+          <a href="#" class="soc">▶</a>
+          <a href="#" class="soc">◉</a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="ft-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">API Access</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2025 AceAI Interview Coach. All rights reserved.</p>
+      
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
